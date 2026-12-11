@@ -1,0 +1,41 @@
+jurisdiction,var_id,level,issue
+IR,V03,warning,not determined from the sources read
+IR,V04,warning,low confidence: keep on the open list
+IR,V05,warning,not determined from the sources read
+IR,V07,warning,law unclear on the texts read: no score
+IR,V07,warning,low confidence: keep on the open list
+IR,V08,warning,not determined from the sources read
+IR,V10,warning,coded from secondary sources only: find the primary text
+IR,V10,warning,low confidence: keep on the open list
+IR,V11,warning,coded from secondary sources only: find the primary text
+IR,V11,warning,low confidence: keep on the open list
+MA,V12,warning,coded from secondary sources only: find the primary text
+MA,V12,warning,low confidence: keep on the open list
+TN,V11,warning,not determined from the sources read
+DZ,V01,warning,low confidence: keep on the open list
+DZ,V05,warning,low confidence: keep on the open list
+DZ,V06,warning,low confidence: keep on the open list
+DZ,V09,warning,low confidence: keep on the open list
+DZ,V11,warning,not determined from the sources read
+ID,V04,warning,low confidence: keep on the open list
+ID,V09,warning,coded from secondary sources only: find the primary text
+ID,V09,warning,low confidence: keep on the open list
+ID,V10,warning,low confidence: keep on the open list
+MY,V01,warning,not determined from the sources read
+MY,V02,warning,not determined from the sources read
+MY,V03,warning,not determined from the sources read
+MY,V04,warning,not determined from the sources read
+MY,V05,warning,not determined from the sources read
+MY,V06,warning,not determined from the sources read
+MY,V08,warning,not determined from the sources read
+MY,V09,warning,not determined from the sources read
+MY,V10,warning,not determined from the sources read
+MY,V11,warning,not determined from the sources read
+PK,V01,warning,not determined from the sources read
+PK,V02,warning,not determined from the sources read
+PK,V03,warning,not determined from the sources read
+PK,V04,warning,not determined from the sources read
+PK,V05,warning,not determined from the sources read
+PK,V06,warning,not determined from the sources read
+PK,V08,warning,not determined from the sources read
+PK,V11,warning,not determined from the sources read

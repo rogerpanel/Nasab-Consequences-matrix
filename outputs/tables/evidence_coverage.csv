@@ -1,0 +1,85 @@
+jurisdiction,var_id,variable,n_rows,best_grade
+IR,V01,Maternal filiation,7,primary_unofficial
+IR,V02,Paternal acknowledgment (iqrar),8,primary_unofficial
+IR,V03,DNA / scientific evidence,5,primary_unofficial
+IR,V04,Paternal maintenance duty,2,primary_unofficial
+IR,V05,Name,3,primary_unofficial
+IR,V06,Inheritance,4,primary_unofficial
+IR,V07,Nationality transmission,9,primary_unofficial
+IR,V08,Registration route,8,primary_unofficial
+IR,V09,Criminal exposure of the mother,21,primary_unofficial
+IR,V10,Kafala or adoption,3,secondary
+IR,V11,Leading case,1,secondary
+IR,V12,Latest reform,3,primary_unofficial
+MA,V01,Maternal filiation,11,primary_official
+MA,V02,Paternal acknowledgment (iqrar),10,primary_official
+MA,V03,DNA / scientific evidence,12,primary_official
+MA,V04,Paternal maintenance duty,15,primary_official
+MA,V05,Name,4,primary_official
+MA,V06,Inheritance,12,primary_official
+MA,V07,Nationality transmission,5,primary_unofficial
+MA,V08,Registration route,7,primary_official
+MA,V09,Criminal exposure of the mother,6,primary_official
+MA,V10,Kafala or adoption,9,primary_official
+MA,V11,Leading case,6,primary_unofficial
+MA,V12,Latest reform,6,primary_official
+TN,V01,Maternal filiation,1,primary_unofficial
+TN,V02,Paternal acknowledgment (iqrar),5,primary_unofficial
+TN,V03,DNA / scientific evidence,3,primary_unofficial
+TN,V04,Paternal maintenance duty,5,primary_unofficial
+TN,V05,Name,4,primary_unofficial
+TN,V06,Inheritance,2,primary_unofficial
+TN,V07,Nationality transmission,3,primary_unofficial
+TN,V08,Registration route,8,primary_unofficial
+TN,V09,Criminal exposure of the mother,14,primary_official
+TN,V10,Kafala or adoption,7,primary_unofficial
+TN,V11,Leading case,0,none
+TN,V12,Latest reform,4,primary_unofficial
+DZ,V01,Maternal filiation,1,primary_official
+DZ,V02,Paternal acknowledgment (iqrar),6,primary_official
+DZ,V03,DNA / scientific evidence,2,primary_official
+DZ,V04,Paternal maintenance duty,2,primary_official
+DZ,V05,Name,6,primary_official
+DZ,V06,Inheritance,2,primary_official
+DZ,V07,Nationality transmission,4,primary_official
+DZ,V08,Registration route,3,primary_official
+DZ,V09,Criminal exposure of the mother,5,primary_official
+DZ,V10,Kafala or adoption,5,primary_official
+DZ,V11,Leading case,0,none
+DZ,V12,Latest reform,0,none
+ID,V01,Maternal filiation,4,primary_official
+ID,V02,Paternal acknowledgment (iqrar),14,primary_official
+ID,V03,DNA / scientific evidence,4,primary_official
+ID,V04,Paternal maintenance duty,6,primary_official
+ID,V05,Name,2,primary_official
+ID,V06,Inheritance,5,primary_official
+ID,V07,Nationality transmission,3,primary_official
+ID,V08,Registration route,9,primary_official
+ID,V09,Criminal exposure of the mother,3,primary_official
+ID,V10,Kafala or adoption,2,primary_official
+ID,V11,Leading case,8,primary_official
+ID,V12,Latest reform,3,primary_official
+MY,V01,Maternal filiation,0,none
+MY,V02,Paternal acknowledgment (iqrar),0,none
+MY,V03,DNA / scientific evidence,0,none
+MY,V04,Paternal maintenance duty,0,none
+MY,V05,Name,0,none
+MY,V06,Inheritance,0,none
+MY,V07,Nationality transmission,9,primary_official
+MY,V08,Registration route,2,primary_official
+MY,V09,Criminal exposure of the mother,0,none
+MY,V10,Kafala or adoption,1,primary_official
+MY,V11,Leading case,0,none
+MY,V12,Latest reform,6,primary_official
+PK,V01,Maternal filiation,1,primary_unofficial
+PK,V02,Paternal acknowledgment (iqrar),2,primary_official
+PK,V03,DNA / scientific evidence,1,primary_unofficial
+PK,V04,Paternal maintenance duty,4,primary_official
+PK,V05,Name,1,primary_official
+PK,V06,Inheritance,1,primary_official
+PK,V07,Nationality transmission,3,primary_unofficial
+PK,V08,Registration route,7,primary_official
+PK,V09,Criminal exposure of the mother,22,primary_official
+PK,V10,Kafala or adoption,9,primary_official
+PK,V11,Leading case,0,none
+PK,V12,Latest reform,3,primary_unofficial

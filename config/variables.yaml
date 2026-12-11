@@ -1,0 +1,36 @@
+# Machine-readable codebook. Keep in sync with codebook/codebook.md.
+jurisdictions:
+  IR: Iran
+  MA: Morocco
+  TN: Tunisia
+  DZ: Algeria
+  ID: Indonesia
+  MY: Malaysia
+  PK: Pakistan
+variables:
+  V01: {name: Maternal filiation, scored: true,
+        values: [full, full_with_conditions, limited, none, contested, not_determined]}
+  V02: {name: Paternal acknowledgment (iqrar), scored: true,
+        values: [yes_creates_nasab, yes_if_zina_not_stated, yes_limited_effects, "no", not_determined]}
+  V03: {name: DNA / scientific evidence, scored: true,
+        values: [admissible_creates_nasab, admissible_limited_effects, admissible_only_to_deny, not_admissible, unclear, not_determined]}
+  V04: {name: Paternal maintenance duty, scored: true,
+        values: [yes_statute, yes_case_law, discretionary, "no", not_determined]}
+  V05: {name: Name, scored: true,
+        values: [father_surname, mother_surname, neutral_assigned, stigmatising_marker, no_rule, not_determined]}
+  V06: {name: Inheritance, scored: true,
+        values: [from_both, from_mother_only, from_mother_plus_bequest, none, not_determined]}
+  V07: {name: Nationality transmission, scored: true,
+        values: [via_mother_equal, via_mother_conditional, via_father_only, birthplace_only, unclear, not_determined]}
+  V08: {name: Registration route, scored: true,
+        values: [standard_no_marker, standard_with_marker, court_order_required, administrative_special_procedure, no_route, not_determined]}
+  V09: {name: Criminal exposure of the mother, scored: true,
+        values: [hadd_or_criminal_offence_active, criminal_offence_complaint_only, offence_with_registration_firewall, no_offence_for_unmarried_adults, unclear, not_determined]}
+  V10: {name: Kafala or adoption, scored: true,
+        values: [full_adoption, kafala_with_name_change, kafala_only, institutional_only, not_determined]}
+  V11: {name: Leading case, scored: false, values: free_text}
+  V12: {name: Latest reform, scored: false, values: free_text}
+confidence: [high, medium, low]
+# not_determined: the sources read do not settle the cell; no score is given (codebook v0.3).
+# typology T5 (presumption stretching) is coded by hand here, from the texts cited in the article:
+typology_T5: {IR: true, MA: true, TN: true, DZ: true, ID: true, MY: null, PK: null}

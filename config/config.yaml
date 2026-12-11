@@ -1,0 +1,16 @@
+# Each rule is coded in the latest version of its text read by this date (codebook v0.3).
+reference_date: "2026-12-08"
+coders: [C1, C2]
+paths:
+  coding: data/coding
+  processed: data/processed
+  tables: outputs/tables
+  figures: outputs/figures
+  raw: data/raw
+contact_email_env: CONTACT_EMAIL
+reliability:
+  target_alpha: 0.80
+  minimum_alpha: 0.667
+word_limits:   # IJLPF
+  total_including_footnotes: 10000
+  abstract: 220
